@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Litz Cafe | Order Online</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="site-shell">
+    <header class="hero" id="home">
+      <nav class="topbar">
+        <a class="brand" href="#home">Litz Cafe</a>
+        <div class="nav-links">
+          <a href="#home">Home</a>
+          <a href="#top-picks">Top Picks</a>
+          <a href="#menu">Menu</a>
+          <a href="#cart-panel">Cart</a>
+        </div>
+      </nav>
+
+      <div class="hero-grid">
+        <section class="hero-copy">
+          <p class="eyebrow">Cafe + Order System</p>
+          <h1>Make every moments matter.</h1>
+          <p class="intro">
+            Browse the menu, check item photos, build your cart, adjust quantities, and finish checkout with GCash or Debit/Credit Card.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#menu">Start Your Order</a>
+            <a class="button secondary" href="#top-picks">See Top Picks</a>
+          </div>
+
+          <div class="hero-facts">
+            <div class="fact-card">
+              <strong>15-20 min</strong>
+              <span>Estimated prep time</span>
+            </div>
+            <div class="fact-card">
+              <strong>GCash + Card</strong>
+              <span>Fast digital checkout</span>
+            </div>
+            <div class="fact-card">
+              <strong>Fresh daily</strong>
+              <span>Roasted, blended, baked</span>
+            </div>
+          </div>
+        </section>
+
+        <aside class="hero-panel">
+          <p class="panel-label">Top Picks</p>
+          <div class="top-pick-list">
+            <article class="top-pick-item">
+              <img src="assets/vanilla-iced-latte.svg" alt="Vanilla Iced Latte">
+              <div>
+                <h2>Vanilla Iced Latte</h2>
+                <p>Cold espresso, milk, and vanilla over ice.</p>
+              </div>
+              <strong>PHP 165</strong>
+            </article>
+            <article class="top-pick-item">
+              <img src="assets/mango-shake.svg" alt="Mango Shake">
+              <div>
+                <h2>Mango Shake</h2>
+                <p>Sweet mango blended into a creamy chill.</p>
+              </div>
+              <strong>PHP 145</strong>
+            </article>
+            <article class="top-pick-item">
+              <img src="assets/butter-croissant.svg" alt="Butter Croissant">
+              <div>
+                <h2>Butter Croissant</h2>
+                <p>Flaky pastry with a crisp golden finish.</p>
+              </div>
+              <strong>PHP 95</strong>
+            </article>
+          </div>
+        </aside>
+      </div>
+    </header>
+
+    <main>
+      <section class="top-picks" id="top-picks">
+        <div class="section-heading">
+          <p class="eyebrow">Landing Page Highlights</p>
+          <h2>Cafe favorites to start with.</h2>
+          <p class="section-copy">These are the items customers usually choose first when they want something balanced, refreshing, and easy to love.</p>
+        </div>
+
+        <div class="highlight-grid">
+          <article class="highlight-card">
+            <img src="assets/cappuccino.svg" alt="Cappuccino">
+            <div class="highlight-copy">
+              <p class="small-label">Hot Coffee</p>
+              <h3>Cappuccino</h3>
+              <p>Rich espresso with a smooth layer of foamed milk.</p>
+            </div>
+          </article>
+          <article class="highlight-card">
+            <img src="assets/strawberry-banana.svg" alt="Strawberry Banana Shake">
+            <div class="highlight-copy">
+              <p class="small-label">Fruit Shake</p>
+              <h3>Strawberry Banana</h3>
+              <p>Bright berry notes with creamy banana texture.</p>
+            </div>
+          </article>
+          <article class="highlight-card">
+            <img src="assets/cinnamon-roll.svg" alt="Cinnamon Roll">
+            <div class="highlight-copy">
+              <p class="small-label">Pastry</p>
+              <h3>Cinnamon Roll</h3>
+              <p>Soft, sweet, and baked with a warm cinnamon swirl.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="order-section" id="menu">
+        <div class="order-layout">
+          <div class="catalog">
+            <div class="section-heading">
+              <p class="eyebrow">Order Menu</p>
+              <h2>Select your items and add them to the cart.</h2>
+              <p class="section-copy">Each card includes a reference image, quantity controls, and an add-to-cart action with automatic cart totals.</p>
+            </div>
+
+            <div class="category-block">
+              <div class="category-title">
+                <p class="small-label">Category 01</p>
+                <h3>Iced and Hot Coffee</h3>
+              </div>
+              <div class="product-grid">
+                <article class="product-card" data-id="espresso" data-name="Espresso" data-price="110">
+                  <img src="assets/espresso.svg" alt="Espresso">
+                  <div class="product-copy">
+                    <p class="small-label">Coffee</p>
+                    <h4>Espresso</h4>
+                    <p>Bold and concentrated with a smooth crema finish.</p>
+                  </div>
+                  <div class="product-meta">
+                    <strong>PHP 110</strong>
+                    <div class="quantity-selector">
+                      <button class="qty-btn" type="button" data-action="decrease">-</button>
+                      <span class="qty-value">1</span>
+                      <button class="qty-btn" type="button" data-action="increase">+</button>
+                    </div>
+                  </div>
+                  <button class="add-button" type="button">Add to Cart</button>
+                </article>
+
+                <article class="product-card" data-id="cappuccino" data-name="Cappuccino" data-price="155">
+                  <img src="assets/cappuccino.svg" alt="Cappuccino">
+                  <div class="product-copy">
+                    <p class="small-label">Coffee</p>
+                    <h4>Cappuccino</h4>
+                    <p>Velvety milk foam over rich espresso.</p>
+                  </div>
+                  <div class="product-meta">
+                    <strong>PHP 155</strong>
+                    <div class="quantity-selector">
+                      <button class="qty-btn" type="button" data-action="decrease">-</button>
+                      <span class="qty-value">1</span>
+                      <button class="qty-btn" type="button" data-action="increase">+</button>
+                    </div>
+                  </div>
+                  <button class="add-button" type="button">Add to Cart</button>
+                </article>
+
+                <article class="product-card" data-id="vanilla-iced-latte" data-name="Vanilla Iced Latte" data-price="165">
+                  <img src="assets/vanilla-iced-latte.svg" alt="Vanilla Iced Latte">
+                  <div class="product-copy">
+                    <p class="small-label">Coffee</p>
+                    <h4>Vanilla Iced Latte</h4>
+                    <p>Cold espresso with silky milk and vanilla sweetness.</p>
+                  </div>
+                  <div class="product-meta">
+                    <strong>PHP 165</strong>
+                    <div class="quantity-selector">
+                      <button class="qty-btn" type="button" data-action="decrease">-</button>
+                      <span class="qty-value">1</span>
+                      <button class="qty-btn" type="button" data-action="increase">+</button>
+                    </div>
+                  </div>
+                  <button class="add-button" type="button">Add to Cart</button>
+                </article>
+              </div>
+            </div>
+
+            <div class="category-block">
+              <div class="category-title">
+                <p class="small-label">Category 02</p>
+                <h3>Fruit Shakes</h3>
+              </div>
+              <div class="product-grid">
+                <article class="product-card" data-id="mango-shake" data-name="Mango Shake" data-price="145">
+                  <img src="assets/mango-shake.svg" alt="Mango Shake">
+                  <div class="product-copy">
+                    <p class="small-label">Shake</p>
+                    <h4>Mango Shake</h4>
+                    <p>Refreshing mango blend with a smooth creamy finish.</p>
+                  </div>
+                  <div class="product-meta">
+                    <strong>PHP 145</strong>
+                    <div class="quantity-selector">
+                      <button class="qty-btn" type="button" data-action="decrease">-</button>
+                      <span class="qty-value">1</span>
+                      <button class="qty-btn" type="button" data-action="increase">+</button>
+                    </div>
+                  </div>
+                  <button class="add-button" type="button">Add to Cart</button>
+                </article>
+
+                <article class="product-card" data-id="strawberry-banana" data-name="Strawberry Banana" data-price="150">
+                  <img src="assets/strawberry-banana.svg" alt="Strawberry Banana">
+                  <div class="product-copy">
+                    <p class="small-label">Shake</p>
+                    <h4>Strawberry Banana</h4>
+                    <p>Sweet berries and banana blended into a creamy cooler.</p>
+                  </div>
+                  <div class="product-meta">
+                    <strong>PHP 150</strong>
+                    <div class="quantity-selector">
+                      <button class="qty-btn" type="button" data-action="decrease">-</button>
+                      <span class="qty-value">1</span>
+                      <button class="qty-btn" type="button" data-action="increase">+</button>
+                    </div>
+                  </div>
+                  <button class="add-button" type="button">Add to Cart</button>
+                </article>
+
+                <article class="product-card" data-id="avocado-honey" data-name="Avocado Honey" data-price="160">
+                  <img src="assets/avocado-honey.svg" alt="Avocado Honey">
+                  <div class="product-copy">
+                    <p class="small-label">Shake</p>
+                    <h4>Avocado Honey</h4>
+                    <p>Rich avocado blended with light honey sweetness.</p>
+                  </div>
+                  <div class="product-meta">
+                    <strong>PHP 160</strong>
+                    <div class="quantity-selector">
+                      <button class="qty-btn" type="button" data-action="decrease">-</button>
+                      <span class="qty-value">1</span>
+                      <button class="qty-btn" type="button" data-action="increase">+</button>
+                    </div>
+                  </div>
+                  <button class="add-button" type="button">Add to Cart</button>
+                </article>
+              </div>
+            </div>
+
+            <div class="category-block">
+              <div class="category-title">
+                <p class="small-label">Category 03</p>
+                <h3>Pastries</h3>
+              </div>
+              <div class="product-grid">
+                <article class="product-card" data-id="butter-croissant" data-name="Butter Croissant" data-price="95">
+                  <img src="assets/butter-croissant.svg" alt="Butter Croissant">
+                  <div class="product-copy">
+                    <p class="small-label">Pastry</p>
+                    <h4>Butter Croissant</h4>
+                    <p>Golden, flaky layers baked fresh each day.</p>
+                  </div>
+                  <div class="product-meta">
+                    <strong>PHP 95</strong>
+                    <div class="quantity-selector">
+                      <button class="qty-btn" type="button" data-action="decrease">-</button>
+                      <span class="qty-value">1</span>
+                      <button class="qty-btn" type="button" data-action="increase">+</button>
+                    </div>
+                  </div>
+                  <button class="add-button" type="button">Add to Cart</button>
+                </article>
+
+                <article class="product-card" data-id="cinnamon-roll" data-name="Cinnamon Roll" data-price="120">
+                  <img src="assets/cinnamon-roll.svg" alt="Cinnamon Roll">
+                  <div class="product-copy">
+                    <p class="small-label">Pastry</p>
+                    <h4>Cinnamon Roll</h4>
+                    <p>Soft pastry finished with a fragrant cinnamon swirl.</p>
+                  </div>
+                  <div class="product-meta">
+                    <strong>PHP 120</strong>
+                    <div class="quantity-selector">
+                      <button class="qty-btn" type="button" data-action="decrease">-</button>
+                      <span class="qty-value">1</span>
+                      <button class="qty-btn" type="button" data-action="increase">+</button>
+                    </div>
+                  </div>
+                  <button class="add-button" type="button">Add to Cart</button>
+                </article>
+
+                <article class="product-card" data-id="lemon-tart" data-name="Lemon Tart" data-price="135">
+                  <img src="assets/lemon-tart.svg" alt="Lemon Tart">
+                  <div class="product-copy">
+                    <p class="small-label">Pastry</p>
+                    <h4>Lemon Tart</h4>
+                    <p>Bright citrus filling in a crisp buttery shell.</p>
+                  </div>
+                  <div class="product-meta">
+                    <strong>PHP 135</strong>
+                    <div class="quantity-selector">
+                      <button class="qty-btn" type="button" data-action="decrease">-</button>
+                      <span class="qty-value">1</span>
+                      <button class="qty-btn" type="button" data-action="increase">+</button>
+                    </div>
+                  </div>
+                  <button class="add-button" type="button">Add to Cart</button>
+                </article>
+              </div>
+            </div>
+          </div>
+
+          <aside class="cart-panel" id="cart-panel">
+            <div class="cart-head">
+              <p class="eyebrow">Your Cart</p>
+              <h3>Order Summary</h3>
+            </div>
+
+            <div class="status-banner" id="status-banner">
+              Select items to begin your order.
+            </div>
+
+            <div class="cart-items" id="cart-items">
+              <p class="empty-state">Your cart is empty. Add a drink or pastry to continue.</p>
+            </div>
+
+            <div class="cart-totals">
+              <div>
+                <span>Items</span>
+                <strong id="cart-count">0</strong>
+              </div>
+              <div>
+                <span>Subtotal</span>
+                <strong id="cart-subtotal">PHP 0</strong>
+              </div>
+              <div>
+                <span>Service Fee</span>
+                <strong id="service-fee">PHP 25</strong>
+              </div>
+              <div class="grand-total">
+                <span>Total</span>
+                <strong id="cart-total">PHP 0</strong>
+              </div>
+            </div>
+
+            <button class="button primary checkout-button" id="open-checkout" type="button" disabled>
+              Proceed to Checkout
+            </button>
+          </aside>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <section class="modal hidden" id="checkout-modal" aria-hidden="true">
+    <div class="modal-card">
+      <button class="close-modal" id="close-checkout" type="button" aria-label="Close checkout">×</button>
+      <p class="eyebrow">Checkout</p>
+      <h2>Confirm your order</h2>
+      <p class="modal-copy">Review your quantities, choose a payment option, and place your order. A confirmation message appears during checkout and after you finish.</p>
+
+      <div class="checkout-items" id="checkout-items"></div>
+
+      <form class="checkout-form" id="checkout-form">
+        <label>
+          Full Name
+          <input type="text" name="customerName" placeholder="Enter your name" required>
+        </label>
+
+        <label>
+          Pickup Note
+          <input type="text" name="pickupNote" placeholder="Counter pickup or special request">
+        </label>
+
+        <fieldset class="payment-options">
+          <legend>Payment Option</legend>
+          <label class="payment-card">
+            <input type="radio" name="payment" value="GCash" required>
+            <img src="assets/gcash.svg" alt="GCash">
+            <span>GCash</span>
+          </label>
+          <label class="payment-card">
+            <input type="radio" name="payment" value="Debit/Credit Card" required>
+            <img src="assets/card.svg" alt="Debit or credit card">
+            <span>Debit/Credit Card</span>
+          </label>
+        </fieldset>
+
+        <div class="checkout-confirmation" id="checkout-confirmation">
+          Ready to checkout. Please review your order and select a payment method.
+        </div>
+
+        <div class="checkout-summary">
+          <div>
+            <span>Subtotal</span>
+            <strong id="checkout-subtotal">PHP 0</strong>
+          </div>
+          <div>
+            <span>Service Fee</span>
+            <strong>PHP 25</strong>
+          </div>
+          <div class="grand-total">
+            <span>Total</span>
+            <strong id="checkout-total">PHP 0</strong>
+          </div>
+        </div>
+
+        <button class="button primary place-order" type="submit">Place Order</button>
+      </form>
+    </div>
+  </section>
+
+  <section class="toast hidden" id="order-toast" aria-live="polite">
+    <div class="toast-card">
+      <p class="eyebrow">Order Confirmed</p>
+      <h3 id="toast-title">Thank you for your order.</h3>
+      <p id="toast-message">Your order is now being prepared.</p>
+      <button class="button secondary" id="close-toast" type="button">Close</button>
+    </div>
+  </section>
+
+  <button class="back-to-top hidden" id="back-to-top" type="button" aria-label="Back to top">
+    <span aria-hidden="true">↑</span>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
