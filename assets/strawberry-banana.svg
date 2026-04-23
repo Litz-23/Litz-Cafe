@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-labelledby="title desc">
+  <title id="title">Strawberry Banana</title>
+  <desc id="desc">Illustration of a strawberry banana shake with fruit.</desc>
+  <rect width="640" height="480" fill="#231611"/>
+  <ellipse cx="320" cy="392" rx="190" ry="36" fill="#100b08" opacity="0.38"/>
+  <path d="M248 126h144l-18 228c-2 31-28 56-60 56h-4c-32 0-58-25-60-56z" fill="#f5d3c4"/>
+  <path d="M262 144h116l-12 178c-2 27-24 48-51 48h-2c-27 0-49-21-51-48z" fill="#eb9ba1"/>
+  <rect x="286" y="92" width="68" height="36" rx="14" fill="#fff3de"/>
+  <rect x="242" y="122" width="156" height="10" rx="5" fill="#fff3de"/>
+  <path d="M452 158c0 35-29 64-64 64s-64-29-64-64 29-52 64-52 64 17 64 52z" fill="#f5d15f"/>
+  <path d="M148 188c0-25 20-45 45-45 8 0 16 2 23 6-3-20 6-33 17-45 12 7 24 22 20 44 16 0 29 13 29 30 0 26-22 46-67 46s-67-20-67-36z" fill="#dc4f59"/>
+  <circle cx="194" cy="174" r="4" fill="#ffd87b"/>
+  <circle cx="224" cy="196" r="4" fill="#ffd87b"/>
+  <circle cx="208" cy="210" r="4" fill="#ffd87b"/>
+</svg>

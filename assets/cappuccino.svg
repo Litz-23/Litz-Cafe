@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-labelledby="title desc">
+  <title id="title">Cappuccino</title>
+  <desc id="desc">Illustration of a cappuccino with latte art.</desc>
+  <rect width="640" height="480" fill="#291b13"/>
+  <ellipse cx="320" cy="392" rx="205" ry="38" fill="#130d09" opacity="0.42"/>
+  <rect x="195" y="162" width="250" height="148" rx="26" fill="#f6efe8"/>
+  <circle cx="320" cy="237" r="82" fill="#9e6d4d"/>
+  <path d="M320 187c28 0 52 20 52 44 0 29-28 47-52 66-24-19-52-37-52-66 0-24 24-44 52-44z" fill="#efe0ce"/>
+  <path d="M445 190h34c34 0 62 25 62 58s-28 58-62 58h-34v-30h27c17 0 31-13 31-28s-14-28-31-28h-27z" fill="#f6efe8"/>
+  <rect x="175" y="310" width="290" height="18" rx="9" fill="#c7aa8b"/>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-labelledby="title desc">
+  <title id="title">Lemon Tart</title>
+  <desc id="desc">Illustration of a lemon tart slice.</desc>
+  <rect width="640" height="480" fill="#1b140f"/>
+  <ellipse cx="320" cy="394" rx="186" ry="34" fill="#0f0a08" opacity="0.35"/>
+  <path d="M194 312l124-150c17-21 49-21 66 0l124 150z" fill="#efcf68"/>
+  <path d="M214 312l108-131c8-10 23-10 31 0l107 131z" fill="#f9e493"/>
+  <rect x="188" y="312" width="320" height="24" rx="12" fill="#d39a4b"/>
+  <path d="M320 180c14-27 38-47 69-56-6 29-24 52-51 69" fill="#fff8cf" opacity="0.85"/>
+</svg>

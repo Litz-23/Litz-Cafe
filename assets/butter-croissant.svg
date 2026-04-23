@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-labelledby="title desc">
+  <title id="title">Butter Croissant</title>
+  <desc id="desc">Illustration of a butter croissant.</desc>
+  <rect width="640" height="480" fill="#1c140f"/>
+  <ellipse cx="320" cy="376" rx="205" ry="38" fill="#0f0a08" opacity="0.35"/>
+  <path d="M170 282c0-77 67-139 150-139 28 0 56 7 78 20 22-13 50-20 78-20 83 0 150 62 150 139-38 23-101 36-228 36S208 305 170 282z" fill="#f0b34f"/>
+  <path d="M232 257c13-54 51-97 102-120-21 26-34 58-34 92 0 29 9 58 25 81-39-11-72-29-93-53z" fill="#f5d48d"/>
+  <path d="M408 137c51 23 89 66 102 120-21 24-54 42-93 53 16-23 25-52 25-81 0-34-13-66-34-92z" fill="#e99e37"/>
+  <path d="M290 174c11 26 17 54 17 82 0 19-3 38-9 55" fill="none" stroke="#c9892e" stroke-width="14" stroke-linecap="round"/>
+  <path d="M350 164c15 29 23 60 23 92 0 20-3 39-9 57" fill="none" stroke="#c9892e" stroke-width="14" stroke-linecap="round"/>
+</svg>

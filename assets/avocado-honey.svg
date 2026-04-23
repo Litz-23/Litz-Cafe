@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-labelledby="title desc">
+  <title id="title">Avocado Honey</title>
+  <desc id="desc">Illustration of an avocado honey shake.</desc>
+  <rect width="640" height="480" fill="#1d1711"/>
+  <ellipse cx="320" cy="390" rx="188" ry="36" fill="#100b08" opacity="0.38"/>
+  <path d="M246 128h148l-18 226c-3 32-30 57-62 57h-4c-32 0-59-25-62-57z" fill="#d8ddb1"/>
+  <path d="M262 146h116l-13 176c-2 27-25 48-52 48s-50-21-52-48z" fill="#9cb16d"/>
+  <rect x="286" y="92" width="68" height="38" rx="14" fill="#fff3de"/>
+  <rect x="242" y="124" width="156" height="10" rx="5" fill="#fff3de"/>
+  <path d="M468 198c0 48-39 87-87 87s-87-39-87-87 39-87 87-87 87 39 87 87z" fill="#53713f"/>
+  <path d="M440 198c0 33-26 59-59 59s-59-26-59-59 26-59 59-59 59 26 59 59z" fill="#bad08d"/>
+  <circle cx="381" cy="210" r="24" fill="#7c4f2e"/>
+</svg>

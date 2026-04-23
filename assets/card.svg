@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" role="img" aria-labelledby="title desc">
+  <title id="title">Debit or credit card</title>
+  <desc id="desc">Debit or credit card illustration for checkout.</desc>
+  <rect width="320" height="220" rx="28" fill="#3b271c"/>
+  <rect x="20" y="20" width="280" height="180" rx="22" fill="#5b3d2d"/>
+  <rect x="20" y="58" width="280" height="32" fill="#160f0b"/>
+  <rect x="42" y="122" width="50" height="36" rx="7" fill="#d9b98d"/>
+  <path d="M118 136h74" stroke="#f7efe6" stroke-width="12" stroke-linecap="round"/>
+  <path d="M118 162h106" stroke="#c7aa8b" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="246" cy="144" r="22" fill="#f4c065" opacity="0.95"/>
+  <circle cx="268" cy="144" r="22" fill="#f0d9af" opacity="0.85"/>
+</svg>

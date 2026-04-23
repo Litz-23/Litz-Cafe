@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-labelledby="title desc">
+  <title id="title">Espresso</title>
+  <desc id="desc">Illustration of an espresso cup on a dark brown background.</desc>
+  <rect width="640" height="480" fill="#211610"/>
+  <ellipse cx="320" cy="382" rx="190" ry="42" fill="#120d0a" opacity="0.45"/>
+  <rect x="212" y="174" width="218" height="128" rx="20" fill="#f6efe8"/>
+  <rect x="228" y="196" width="186" height="78" rx="16" fill="#5a351f"/>
+  <path d="M430 194h28c31 0 55 24 55 53s-24 53-55 53h-28v-28h25c15 0 27-11 27-25s-12-25-27-25h-25z" fill="#f6efe8"/>
+  <rect x="186" y="302" width="270" height="18" rx="9" fill="#c7aa8b"/>
+  <path d="M267 140c0-20 18-30 18-52 14 18 18 27 18 41 0 12-5 21-12 28-16-3-24-7-24-17z" fill="#e7d8c7" opacity="0.85"/>
+  <path d="M327 132c0-20 18-30 18-52 14 18 18 27 18 41 0 12-5 21-12 28-16-3-24-7-24-17z" fill="#e7d8c7" opacity="0.65"/>
+</svg>

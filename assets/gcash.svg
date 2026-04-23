@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" role="img" aria-labelledby="title desc">
+  <title id="title">GCash</title>
+  <desc id="desc">GCash payment card illustration.</desc>
+  <rect width="320" height="220" rx="28" fill="#0b61ff"/>
+  <rect x="20" y="20" width="280" height="180" rx="22" fill="#1972ff"/>
+  <circle cx="96" cy="110" r="34" fill="#d9ebff"/>
+  <circle cx="128" cy="110" r="34" fill="none" stroke="#d9ebff" stroke-width="12"/>
+  <path d="M186 82h76" stroke="#d9ebff" stroke-width="14" stroke-linecap="round"/>
+  <path d="M186 112h56" stroke="#d9ebff" stroke-width="14" stroke-linecap="round"/>
+  <path d="M186 142h86" stroke="#d9ebff" stroke-width="14" stroke-linecap="round"/>
+</svg>
